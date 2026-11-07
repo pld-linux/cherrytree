@@ -1,12 +1,12 @@
 Summary:	A hierarchical note taking application
 Summary(pl.UTF-8):	Hierarchiczna aplikacja do robienia notatek
 Name:		cherrytree
-Version:	1.7.2
+Version:	1.7.3
 Release:	1
 License:	GPL v3+
 Group:		X11/Applications
 Source0:	https://github.com/giuspen/cherrytree/releases/download/v%{version}/%{name}_%{version}.tar.xz
-# Source0-md5:	f148eaef68f48c265bc16032c9c30e17
+# Source0-md5:	78bd2323b179e5c6e9754a55503727bb
 URL:		https://www.giuspen.com/cherrytree/
 BuildRequires:	cmake >= 3.5
 BuildRequires:	curl-devel
